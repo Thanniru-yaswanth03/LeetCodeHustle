@@ -8,14 +8,14 @@
 
 | Metric | Result | Benchmark |
 | :--- | :--- | :--- |
-| **Memory** | **42.5 MB** | Beats **0.0%** of submissions |
+| **Memory** | **42.0 MB** | Beats **0.0%** of submissions |
 
 ## 💻 Solution Details
 
 - **File**: [`running-sum-of-1d-array.java`](./running-sum-of-1d-array.java)
 - **Language**: `Java`
 - **Topics**: `Array`, `Prefix Sum`
-- **Submitted**: `Sun, 20 Dec 2026 07:02:59 GMT`
+- **Submitted**: `Sun, 20 Dec 2026 07:14:44 GMT`
 
 ---
 *Synchronized automatically by [StreakForge](https://github.com/streakforge).*
