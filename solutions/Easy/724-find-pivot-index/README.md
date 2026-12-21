@@ -8,14 +8,14 @@
 
 | Metric | Result | Benchmark |
 | :--- | :--- | :--- |
-| **Memory** | **41.5 MB** | Beats **0.0%** of submissions |
+| **Memory** | **41.3 MB** | Beats **0.0%** of submissions |
 
 ## 💻 Solution Details
 
 - **File**: [`find-pivot-index.java`](./find-pivot-index.java)
 - **Language**: `Java`
 - **Topics**: `Array`, `Prefix Sum`
-- **Submitted**: `Mon, 21 Dec 2026 02:49:41 GMT`
+- **Submitted**: `Mon, 21 Dec 2026 02:50:52 GMT`
 
 ---
 *Synchronized automatically by [StreakForge](https://github.com/streakforge).*
