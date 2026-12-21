@@ -1,8 +1,8 @@
 // Problem: 724. Find Pivot Index
 // Difficulty: Easy
 // Language: Java
-// Performance: 42.0 MB (0.0%)
-// Submitted: 2026-12-21T02:50:52.001Z
+// Performance: 42.3 MB (0.0%)
+// Submitted: 2026-12-21T02:50:19.692Z
 
 // class Solution {
 
@@ -54,10 +54,11 @@ class Solution {
         int left =0;
         for(int  i =0 ;i<nums.length;i++){
             int right = total - left - nums[i];
+            
+            left+=nums[i];
             if(left == right){
                 return i;
-            };
-            left+=nums[i];
+            }
         }
         return -1;
     }
