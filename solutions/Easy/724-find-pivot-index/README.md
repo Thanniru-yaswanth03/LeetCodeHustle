@@ -8,14 +8,13 @@
 
 | Metric | Result | Benchmark |
 | :--- | :--- | :--- |
-| **Runtime** | **1 ms** | Beats **100.0%** of submissions |
-| **Memory** | **46.9 MB** | Beats **54.8%** of submissions |
+| **Memory** | **42.0 MB** | Beats **0.0%** of submissions |
 
 ## 💻 Solution Details
 
 - **File**: [`find-pivot-index.java`](./find-pivot-index.java)
 - **Language**: `Java`
-- **Topics**: `Algorithms`
+- **Topics**: `Array`, `Prefix Sum`
 - **Submitted**: `Mon, 21 Dec 2026 02:50:52 GMT`
 
 ---

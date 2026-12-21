@@ -1,8 +1,8 @@
 // Problem: 724. Find Pivot Index
 // Difficulty: Easy
 // Language: Java
-// Performance: 1 ms (100.0%), 46.9 MB (54.8%)
-// Submitted: 2026-12-21T02:50:52.592Z
+// Performance: 42.0 MB (0.0%)
+// Submitted: 2026-12-21T02:50:52.001Z
 
 // class Solution {
 
