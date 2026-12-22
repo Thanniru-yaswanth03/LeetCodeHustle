@@ -4,18 +4,16 @@
 ![Language: Java](https://img.shields.io/badge/Language-Java-blue.svg)
 ![Status: Accepted](https://img.shields.io/badge/Status-Accepted-brightgreen.svg)
 
-## 📊 Performance Statistics
+## 📊 Status
 
-| Metric | Result | Benchmark |
-| :--- | :--- | :--- |
-| **Memory** | **41.9 MB** | Beats **0.0%** of submissions |
+- **Verdict**: Accepted
 
 ## 💻 Solution Details
 
 - **File**: [`best-time-to-buy-and-sell-stock.java`](./best-time-to-buy-and-sell-stock.java)
 - **Language**: `Java`
 - **Topics**: `Array`, `Dynamic Programming`
-- **Submitted**: `Tue, 22 Dec 2026 08:44:36 GMT`
+- **Submitted**: `Tue, 22 Dec 2026 08:45:23 GMT`
 
 ---
 *Synchronized automatically by [StreakForge](https://github.com/streakforge).*
