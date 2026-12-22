@@ -1,7 +1,8 @@
 // Problem: 121. Best Time to Buy and Sell Stock
 // Difficulty: Easy
 // Language: Java
-// Submitted: 2026-12-22T08:45:23.075Z
+// Performance: 41.9 MB (0.0%)
+// Submitted: 2026-12-22T08:44:36.512Z
 
 // class Solution {
 //     public int maxProfit(int[] prices) {
