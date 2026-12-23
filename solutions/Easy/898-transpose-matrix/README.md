@@ -8,14 +8,13 @@
 
 | Metric | Result | Benchmark |
 | :--- | :--- | :--- |
-| **Runtime** | **1 ms** | Beats **53.7%** of submissions |
-| **Memory** | **46.5 MB** | Beats **12.7%** of submissions |
+| **Memory** | **42.2 MB** | Beats **0.0%** of submissions |
 
 ## 💻 Solution Details
 
 - **File**: [`transpose-matrix.java`](./transpose-matrix.java)
 - **Language**: `Java`
-- **Topics**: `Algorithms`
+- **Topics**: `Array`, `Matrix`, `Simulation`
 - **Submitted**: `Wed, 23 Dec 2026 09:38:44 GMT`
 
 ---

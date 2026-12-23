@@ -1,7 +1,7 @@
 // Problem: 898. Transpose Matrix
 // Difficulty: Easy
 // Language: Java
-// Performance: 1 ms (53.7%), 46.5 MB (12.7%)
+// Performance: 42.2 MB (0.0%)
 // Submitted: 2026-12-23T09:38:44.466Z
 
 class Solution {
