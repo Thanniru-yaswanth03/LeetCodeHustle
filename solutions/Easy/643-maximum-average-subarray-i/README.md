@@ -4,16 +4,18 @@
 ![Language: Java](https://img.shields.io/badge/Language-Java-blue.svg)
 ![Status: Accepted](https://img.shields.io/badge/Status-Accepted-brightgreen.svg)
 
-## 📊 Status
+## 📊 Performance Statistics
 
-- **Verdict**: Accepted
+| Metric | Result | Benchmark |
+| :--- | :--- | :--- |
+| **Memory** | **44.8 MB** | Beats **0.0%** of submissions |
 
 ## 💻 Solution Details
 
 - **File**: [`maximum-average-subarray-i.java`](./maximum-average-subarray-i.java)
 - **Language**: `Java`
-- **Topics**: `Algorithms`
-- **Submitted**: `Wed, 23 Dec 2026 08:28:23 GMT`
+- **Topics**: `Array`, `Sliding Window`
+- **Submitted**: `Wed, 23 Dec 2026 08:29:21 GMT`
 
 ---
 *Synchronized automatically by [StreakForge](https://github.com/streakforge).*
