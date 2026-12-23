@@ -13,7 +13,7 @@
 - **File**: [`maximum-subarray.java`](./maximum-subarray.java)
 - **Language**: `Java`
 - **Topics**: `Array`, `Divide and Conquer`, `Dynamic Programming`
-- **Submitted**: `Wed, 23 Dec 2026 10:00:58 GMT`
+- **Submitted**: `Wed, 23 Dec 2026 10:03:03 GMT`
 
 ---
 *Synchronized automatically by [StreakForge](https://github.com/streakforge).*
