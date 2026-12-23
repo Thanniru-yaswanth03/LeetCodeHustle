@@ -8,13 +8,13 @@
 
 | Metric | Result | Benchmark |
 | :--- | :--- | :--- |
-| **Memory** | **42.1 MB** | Beats **0.0%** of submissions |
+| **Memory** | **48.0 MB** | Beats **14.1%** of submissions |
 
 ## 💻 Solution Details
 
 - **File**: [`binary-search.java`](./binary-search.java)
 - **Language**: `Java`
-- **Topics**: `Array`, `Binary Search`
+- **Topics**: `Algorithms`
 - **Submitted**: `Wed, 23 Dec 2026 07:51:01 GMT`
 
 ---

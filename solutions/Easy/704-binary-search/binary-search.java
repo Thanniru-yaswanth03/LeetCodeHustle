@@ -1,7 +1,7 @@
 // Problem: 704. Binary Search
 // Difficulty: Easy
 // Language: Java
-// Performance: 42.1 MB (0.0%)
+// Performance: 48.0 MB (14.1%)
 // Submitted: 2026-12-23T07:51:01.488Z
 
 class Solution {
