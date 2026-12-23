@@ -13,7 +13,7 @@
 - **File**: [`subarray-sum-equals-k.java`](./subarray-sum-equals-k.java)
 - **Language**: `Java`
 - **Topics**: `Array`, `Hash Table`, `Prefix Sum`
-- **Submitted**: `Wed, 23 Dec 2026 10:17:39 GMT`
+- **Submitted**: `Wed, 23 Dec 2026 10:20:41 GMT`
 
 ---
 *Synchronized automatically by [StreakForge](https://github.com/streakforge).*
