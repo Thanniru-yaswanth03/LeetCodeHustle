@@ -4,18 +4,16 @@
 ![Language: Java](https://img.shields.io/badge/Language-Java-blue.svg)
 ![Status: Accepted](https://img.shields.io/badge/Status-Accepted-brightgreen.svg)
 
-## 📊 Performance Statistics
+## 📊 Status
 
-| Metric | Result | Benchmark |
-| :--- | :--- | :--- |
-| **Memory** | **42.0 MB** | Beats **0.0%** of submissions |
+- **Verdict**: Accepted
 
 ## 💻 Solution Details
 
 - **File**: [`merge-sorted-array.java`](./merge-sorted-array.java)
 - **Language**: `Java`
 - **Topics**: `Array`, `Two Pointers`, `Sorting`
-- **Submitted**: `Wed, 23 Dec 2026 07:35:37 GMT`
+- **Submitted**: `Wed, 23 Dec 2026 07:36:23 GMT`
 
 ---
 *Synchronized automatically by [StreakForge](https://github.com/streakforge).*

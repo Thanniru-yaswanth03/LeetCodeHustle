@@ -1,8 +1,7 @@
 // Problem: 88. Merge Sorted Array
 // Difficulty: Easy
 // Language: Java
-// Performance: 42.0 MB (0.0%)
-// Submitted: 2026-12-23T07:35:37.009Z
+// Submitted: 2026-12-23T07:36:23.392Z
 
 // class Solution {
 
