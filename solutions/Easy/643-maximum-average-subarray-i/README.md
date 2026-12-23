@@ -8,14 +8,15 @@
 
 | Metric | Result | Benchmark |
 | :--- | :--- | :--- |
-| **Memory** | **44.6 MB** | Beats **0.0%** of submissions |
+| **Runtime** | **3 ms** | Beats **89.6%** of submissions |
+| **Memory** | **69.4 MB** | Beats **11.9%** of submissions |
 
 ## 💻 Solution Details
 
 - **File**: [`maximum-average-subarray-i.java`](./maximum-average-subarray-i.java)
 - **Language**: `Java`
-- **Topics**: `Array`, `Sliding Window`
-- **Submitted**: `Wed, 23 Dec 2026 08:30:17 GMT`
+- **Topics**: `Algorithms`
+- **Submitted**: `Wed, 23 Dec 2026 08:31:01 GMT`
 
 ---
 *Synchronized automatically by [StreakForge](https://github.com/streakforge).*
