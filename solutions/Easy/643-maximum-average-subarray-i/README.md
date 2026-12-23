@@ -12,8 +12,8 @@
 
 - **File**: [`maximum-average-subarray-i.java`](./maximum-average-subarray-i.java)
 - **Language**: `Java`
-- **Topics**: `Array`, `Sliding Window`
-- **Submitted**: `Wed, 23 Dec 2026 08:27:15 GMT`
+- **Topics**: `Algorithms`
+- **Submitted**: `Wed, 23 Dec 2026 08:28:23 GMT`
 
 ---
 *Synchronized automatically by [StreakForge](https://github.com/streakforge).*
