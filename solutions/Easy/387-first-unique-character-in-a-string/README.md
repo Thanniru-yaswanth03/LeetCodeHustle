@@ -4,16 +4,18 @@
 ![Language: Java](https://img.shields.io/badge/Language-Java-blue.svg)
 ![Status: Accepted](https://img.shields.io/badge/Status-Accepted-brightgreen.svg)
 
-## 📊 Status
+## 📊 Performance Statistics
 
-- **Verdict**: Accepted
+| Metric | Result | Benchmark |
+| :--- | :--- | :--- |
+| **Memory** | **41.9 MB** | Beats **0.0%** of submissions |
 
 ## 💻 Solution Details
 
 - **File**: [`first-unique-character-in-a-string.java`](./first-unique-character-in-a-string.java)
 - **Language**: `Java`
-- **Topics**: `Hash Table`, `String`, `Queue`, `Counting`
-- **Submitted**: `Thu, 24 Dec 2026 09:46:03 GMT`
+- **Topics**: `Algorithms`
+- **Submitted**: `Thu, 24 Dec 2026 09:46:29 GMT`
 
 ---
 *Synchronized automatically by [StreakForge](https://github.com/streakforge).*

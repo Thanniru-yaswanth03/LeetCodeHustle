@@ -1,7 +1,8 @@
 // Problem: 387. First Unique Character in a String
 // Difficulty: Easy
 // Language: Java
-// Submitted: 2026-12-24T09:46:03.141Z
+// Performance: 41.9 MB (0.0%)
+// Submitted: 2026-12-24T09:46:29.604Z
 
 class Solution {
     public int firstUniqChar(String s) {
@@ -9,10 +10,11 @@ class Solution {
     for(char ch : s.toCharArray()){
         map.put(ch, map.getOrDefault(ch,0)+1);
     }
-    for(int i =0;i<s.length;i++){
+    for(int i =0;i< s.length;i++){
         if(map.get(s.charAt(i) == 1) ){
             return i;
         }
     }
+    return -1;
 }
 }
