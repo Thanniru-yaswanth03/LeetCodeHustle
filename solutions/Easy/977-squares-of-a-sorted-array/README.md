@@ -13,7 +13,7 @@
 - **File**: [`squares-of-a-sorted-array.java`](./squares-of-a-sorted-array.java)
 - **Language**: `Java`
 - **Topics**: `Array`, `Two Pointers`, `Sorting`
-- **Submitted**: `Thu, 24 Dec 2026 06:43:01 GMT`
+- **Submitted**: `Thu, 24 Dec 2026 06:56:51 GMT`
 
 ---
 *Synchronized automatically by [StreakForge](https://github.com/streakforge).*
