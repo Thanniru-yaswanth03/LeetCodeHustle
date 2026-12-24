@@ -13,7 +13,7 @@
 - **File**: [`intersection-of-two-arrays-ii.java`](./intersection-of-two-arrays-ii.java)
 - **Language**: `Java`
 - **Topics**: `Array`, `Hash Table`, `Two Pointers`, `Binary Search`, `Sorting`
-- **Submitted**: `Thu, 24 Dec 2026 04:58:18 GMT`
+- **Submitted**: `Thu, 24 Dec 2026 06:20:16 GMT`
 
 ---
 *Synchronized automatically by [StreakForge](https://github.com/streakforge).*
