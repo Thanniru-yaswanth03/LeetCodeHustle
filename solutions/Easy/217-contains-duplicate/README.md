@@ -5,19 +5,16 @@
 ![Language: Java](https://img.shields.io/badge/Language-Java-blue.svg)
 ![Status: Accepted](https://img.shields.io/badge/Status-Accepted-brightgreen.svg)
 
-## 📊 Performance Statistics
+## 📊 Status
 
-| Metric | Result | Benchmark |
-| :--- | :--- | :--- |
-| **Runtime** | **16 ms** | Beats **82.1%** of submissions |
-| **Memory** | **108.4 MB** | Beats **19.4%** of submissions |
+- **Verdict**: Accepted
 
 ## 💻 Solution Details
 
 - **File**: [`contains-duplicate.java`](./contains-duplicate.java)
 - **Language**: `Java`
 - **Topics**: `Array`, `Hash Table`, `Sorting`
-- **Submitted**: `Fri, 25 Dec 2026 07:25:42 GMT`
+- **Submitted**: `Fri, 25 Dec 2026 07:26:30 GMT`
 
 ## 📝 Submitted Code
 
