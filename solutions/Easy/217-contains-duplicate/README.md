@@ -14,7 +14,7 @@
 - **File**: [`contains-duplicate.java`](./contains-duplicate.java)
 - **Language**: `Java`
 - **Topics**: `Array`, `Hash Table`, `Sorting`
-- **Submitted**: `Fri, 25 Dec 2026 07:26:30 GMT`
+- **Submitted**: `Fri, 25 Dec 2026 07:27:21 GMT`
 
 ## 📝 Submitted Code
 
@@ -24,7 +24,7 @@ class Solution {
         HashSet<Integer> set = new HashSet<>();
 
         for(int num:nums){
-            if(set.add(num)==false){
+            if(!set.add(num)){
                 return true;
             };
         }
