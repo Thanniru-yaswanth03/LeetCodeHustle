@@ -1,0 +1,33 @@
+// Problem: 125. Valid Palindrome
+// Difficulty: Easy
+// Language: Java
+// Submitted: 2026-12-25T08:26:56.721Z
+
+class Solution {
+    public boolean isPalindrome(String s) {
+        int l = 0;
+        int r = s.length() - 1;
+
+        while (l < r) {
+            if (!Character.isLetterOrDigit(s.charAt(l))) {
+                l++;
+                continue;
+            }
+
+            if (!Character.isLetterOrDigit(s.charAt(r))) {
+                r--;
+                continue;
+            }
+
+            if (Character.toLowerCase(s.charAt(l)) ==
+                Character.toLowerCase(s.charAt(r))) {
+                l++;
+                r--;
+            } else {
+                return false;
+            }
+        }
+
+        return true;
+    }
+}
