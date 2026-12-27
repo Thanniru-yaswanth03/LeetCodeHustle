@@ -17,3 +17,49 @@
 
 ---
 *Synchronized automatically by [StreakForge](https://github.com/streakforge).*
+
+<!-- STREAKFORGE:START -->
+# 3. [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/)
+
+![Difficulty: Medium](https://img.shields.io/badge/Difficulty-Medium-orange.svg)
+![Language: Java](https://img.shields.io/badge/Language-Java-blue.svg)
+![Status: Accepted](https://img.shields.io/badge/Status-Accepted-brightgreen.svg)
+
+## 📊 Status
+
+- **Verdict**: Accepted
+
+## 💻 Solution Details
+
+- **File**: [`longest-substring-without-repeating-characters.java`](./longest-substring-without-repeating-characters.java)
+- **Language**: `Java`
+- **Topics**: `Hash Table`, `String`, `Sliding Window`
+- **Submitted**: `Sun, 27 Dec 2026 13:59:13 GMT`
+
+## 📝 Submitted Code
+
+```java
+class Solution {
+    public int lengthOfLongestSubstring(String s) {
+        int left =0;
+        int max=0;
+        for(int right =0;right<s.length();right++){
+            for(int i =left;i<right;i++){
+                if(s.charAt(i)==s.charAt(right)){
+                    left = i+1;
+                    break; 
+                }
+            }
+            int curr = right - left +1;
+            if(curr>max){
+                max=curr;
+            }
+        }
+        return max;
+    }
+}
+```
+
+---
+*Synchronized automatically by [StreakForge](https://github.com/streakforge).*
+<!-- STREAKFORGE:END -->
