@@ -14,7 +14,7 @@
 - **File**: [`find-the-k-beauty-of-a-number.java`](./find-the-k-beauty-of-a-number.java)
 - **Language**: `Java`
 - **Topics**: `Math`, `String`, `Sliding Window`
-- **Submitted**: `Mon, 28 Dec 2026 03:05:00 GMT`
+- **Submitted**: `Mon, 28 Dec 2026 03:11:32 GMT`
 
 ## 📝 Submitted Code
 
@@ -22,14 +22,16 @@
 class Solution {
     public int divisorSubstrings(int num, int k) {
         String str = String.valueOf(num);
-        for(int i =0 ;i<str.length();i++){
-            string twoNums = str.substring(i,i+2);
+        int count=0;
+        for(int i =0 ;i<=str.length()-k;i++){
+            String twoNums = str.substring(i,i+k);
             int val = Integer.parseInt(twoNums);
-            if(num%val==0){
-                k++;
-            }
+            if(val!=0 && num%val==0){
+                count++;
+
+            }    
         }
-        return k;
+        return count;
     }
 }
 ```
