@@ -34,7 +34,7 @@
 - **File**: [`longest-substring-without-repeating-characters.java`](./longest-substring-without-repeating-characters.java)
 - **Language**: `Java`
 - **Topics**: `Hash Table`, `String`, `Sliding Window`
-- **Submitted**: `Tue, 29 Dec 2026 15:58:06 GMT`
+- **Submitted**: `Wed, 30 Dec 2026 10:45:08 GMT`
 
 ## 📝 Submitted Code
 

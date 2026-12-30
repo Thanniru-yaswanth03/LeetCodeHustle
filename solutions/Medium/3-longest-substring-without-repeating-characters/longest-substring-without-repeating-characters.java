@@ -1,7 +1,7 @@
 // Problem: 3. Longest Substring Without Repeating Characters
 // Difficulty: Medium
 // Language: Java
-// Submitted: 2026-12-29T15:58:06.948Z
+// Submitted: 2026-12-30T10:45:08.961Z
 
 class Solution {
     public int lengthOfLongestSubstring(String s) {
