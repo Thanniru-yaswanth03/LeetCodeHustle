@@ -1,12 +1,13 @@
 # Problem: 1. Two Sum
 # Difficulty: Easy
 # Language: Python 3
-# Performance: 50 ms (beats 75%), 16.0 MB (beats 70%)
-# LeetCode: https://leetcode.com/problems/two-sum/
-# Synchronized via StreakForge at 2026-11-05T10:38:15.822Z
+# Submitted: 2027-01-01T12:40:30.170Z
 
-class Solution {
-    public int[] twoSum(int[] nums, int target) {
-        
-    }
-}
+class Solution:
+    def twoSum(self, nums: List[int], target: int) -> List[int]:
+        pair_idx = {}
+
+        for i, num in enumerate(nums):
+            if target - num in pair_idx:
+                return [i, pair_idx[target - num]]
+            pair_idx[num] = i

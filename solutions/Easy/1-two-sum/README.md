@@ -19,3 +19,38 @@
 
 ---
 *Synchronized automatically with verified authenticity by [StreakForge](https://github.com/streakforge).*
+
+<!-- STREAKFORGE:START -->
+# 1. [Two Sum](https://leetcode.com/problems/two-sum/)
+
+![Difficulty: Easy](https://img.shields.io/badge/Difficulty-Easy-brightgreen.svg)
+![Language: Python 3](https://img.shields.io/badge/Language-Python%203-blue.svg)
+![Status: Accepted](https://img.shields.io/badge/Status-Accepted-brightgreen.svg)
+
+## 📊 Status
+
+- **Verdict**: Accepted
+
+## 💻 Solution Details
+
+- **File**: [`two-sum.py`](./two-sum.py)
+- **Language**: `Python 3`
+- **Topics**: `Array`, `Hash Table`
+- **Submitted**: `Fri, 01 Jan 2027 12:40:30 GMT`
+
+## 📝 Submitted Code
+
+```python
+class Solution:
+    def twoSum(self, nums: List[int], target: int) -> List[int]:
+        pair_idx = {}
+
+        for i, num in enumerate(nums):
+            if target - num in pair_idx:
+                return [i, pair_idx[target - num]]
+            pair_idx[num] = i
+```
+
+---
+*Synchronized automatically by [StreakForge](https://github.com/streakforge).*
+<!-- STREAKFORGE:END -->
