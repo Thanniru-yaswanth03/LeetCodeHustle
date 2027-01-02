@@ -1,8 +1,8 @@
 // Problem: 101272. Sum of Integer Scores
 // Difficulty: Easy
 // Language: Java
-// Performance: 3 ms (100.0%), 46.6 MB (0.0%)
-// Submitted: 2027-01-02T14:58:44.673Z
+// Performance: 4 ms (50.0%), 46.3 MB (0.0%)
+// Submitted: 2027-01-02T14:59:47.222Z
 
 class Solution {
     public int scoresSum(int[] nums) {

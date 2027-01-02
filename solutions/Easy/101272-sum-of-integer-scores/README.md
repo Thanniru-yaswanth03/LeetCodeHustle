@@ -9,15 +9,15 @@
 
 | Metric | Result | Benchmark |
 | :--- | :--- | :--- |
-| **Runtime** | **3 ms** | Beats **100.0%** of submissions |
-| **Memory** | **46.6 MB** | Beats **0.0%** of submissions |
+| **Runtime** | **4 ms** | Beats **50.0%** of submissions |
+| **Memory** | **46.3 MB** | Beats **0.0%** of submissions |
 
 ## 💻 Solution Details
 
 - **File**: [`sum-of-integer-scores.java`](./sum-of-integer-scores.java)
 - **Language**: `Java`
 - **Topics**: `Algorithms`
-- **Submitted**: `Sat, 02 Jan 2027 14:58:44 GMT`
+- **Submitted**: `Sat, 02 Jan 2027 14:59:47 GMT`
 
 ## 📝 Submitted Code
 
