@@ -1,7 +1,7 @@
 # Problem: 1. Two Sum
 # Difficulty: Easy
 # Language: Python 3
-# Submitted: 2027-01-01T12:40:30.170Z
+# Submitted: 2027-01-02T03:30:57.972Z
 
 class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:

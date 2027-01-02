@@ -36,7 +36,7 @@
 - **File**: [`two-sum.py`](./two-sum.py)
 - **Language**: `Python 3`
 - **Topics**: `Array`, `Hash Table`
-- **Submitted**: `Fri, 01 Jan 2027 12:40:30 GMT`
+- **Submitted**: `Sat, 02 Jan 2027 03:30:57 GMT`
 
 ## 📝 Submitted Code
 
